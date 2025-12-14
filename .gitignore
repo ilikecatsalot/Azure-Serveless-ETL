@@ -1,0 +1,14 @@
+
+local.settings.json
+
+
+venv/
+.venv/
+
+
+__pycache__/
+*.pyc
+
+
+.azure/
+az
